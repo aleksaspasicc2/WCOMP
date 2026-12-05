@@ -1,5 +1,5 @@
 # WCOMP
-A Windows Compatibility Layer for FreeBSD/Linux relying on virualization.
+A Windows Compatibility Layer for FreeBSD/Linux relying on virtualization.
 
 A Rebranding of WLPVS (https://gitlab.com/alexdevv/wlpvs)
 
