@@ -1,4 +1,4 @@
-# SECURITY NOTES
+# SECURITY NOTICE
 
 This software is intended for daily usage as a way to play your favourite titles on unsupported (or barely supported) software. The use of this software to circumvent security controls or violate terms of service of third-party platforms is strictly prohibited and not the intent of this project.
 
